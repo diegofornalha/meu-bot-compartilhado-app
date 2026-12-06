@@ -6,7 +6,6 @@
   "portaWsl": 2370,
   "portaMcp": 7870,
   "herdaDe": null,
-  "paginaUnica": "modulos",
   "maquinaFixa": "meu-box-compartilhado",
   "modulos": "meu-bot-compartilhado",
   "addon": "meu-bot-compartilhado",
@@ -17,5 +16,5 @@
     "portaWsl": 2371,
     "portaMcp": 7871
   },
-  "descricao": "Claude Code Compartilhado (CCC): o meu-bot numa página só, a de Módulos."
+  "descricao": "Claude Code Compartilhado (CCC): o meu-bot na máquina compartilhada, com a conta padrão do administrador e as suas contas do Claude."
 }
