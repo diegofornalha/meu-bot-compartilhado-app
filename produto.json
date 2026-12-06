@@ -7,7 +7,9 @@
   "portaMcp": 7870,
   "herdaDe": null,
   "paginaUnica": "modulos",
+  "maquinaFixa": "meu-box-compartilhado",
   "modulos": "meu-bot-compartilhado",
+  "addon": "meu-bot-compartilhado",
   "releases": "diegofornalha/meu-bot-compartilhado-app",
   "windows": true,
   "estavel": {
