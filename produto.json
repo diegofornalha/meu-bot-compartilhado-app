@@ -16,5 +16,16 @@
     "portaWsl": 2371,
     "portaMcp": 7871
   },
+  "tutoriais": [
+    "claude-login",
+    "contas-claude"
+  ],
+  "semPaginas": [
+    "computador",
+    "gmail",
+    "conta-google",
+    "acervo",
+    "whatsapp"
+  ],
   "descricao": "Claude Code Compartilhado (CCC): o meu-bot na máquina compartilhada, com a conta padrão do administrador e as suas contas do Claude."
 }
