@@ -4,17 +4,17 @@
       <stop offset="0" stop-color="#1b2a4a"/>
       <stop offset="1" stop-color="#0d1322"/>
     </linearGradient>
-    <linearGradient id="bubble" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7aa2ff"/>
+    <linearGradient id="letra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9dbcff"/>
       <stop offset="1" stop-color="#2f6fed"/>
     </linearGradient>
   </defs>
   <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
-  <path d="M232 300 h560 a72 72 0 0 1 72 72 v300 a72 72 0 0 1 -72 72 h-300 l-150 120 v-120 h-110 a72 72 0 0 1 -72 -72 v-300 a72 72 0 0 1 72 -72 z" fill="url(#bubble)"/>
-  <path d="M330 420 l90 76 l-90 76" fill="none" stroke="#0d1322" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="470" y="548" width="200" height="44" rx="22" fill="#0d1322"/>
-  <circle cx="760" cy="300" r="56" fill="#4ccb7f"/>
-  <!-- Canal staging (como o VS Code Insiders): a mesma arte com a faixa laranja. -->
+  <!-- CCC: Claude Code Compartilhado. Três pontos ligados em cima: uma máquina, várias pessoas. -->
+  <g stroke="#4ccb7f" stroke-width="16" stroke-linecap="round"><line x1="352" y1="250" x2="512" y2="250"/><line x1="512" y1="250" x2="672" y2="250"/></g>
+  <circle cx="352" cy="250" r="34" fill="#4ccb7f"/><circle cx="512" cy="250" r="46" fill="#4ccb7f"/><circle cx="672" cy="250" r="34" fill="#4ccb7f"/>
+  <text x="512" y="640" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="330" font-weight="800" letter-spacing="-6" fill="url(#letra)">CCC</text>
+  <!-- App de teste (como o meu-bot-staging): a mesma arte com a faixa laranja. -->
   <clipPath id="canto"><rect x="64" y="64" width="896" height="896" rx="200"/></clipPath>
   <g clip-path="url(#canto)">
     <rect x="64" y="780" width="896" height="180" fill="#f08c00"/>

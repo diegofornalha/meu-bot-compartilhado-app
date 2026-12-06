@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2a4a"/>
+      <stop offset="1" stop-color="#0d1322"/>
+    </linearGradient>
+    <linearGradient id="letra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9dbcff"/>
+      <stop offset="1" stop-color="#2f6fed"/>
+    </linearGradient>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <!-- CCC: Claude Code Compartilhado. Três pontos ligados em cima: uma máquina, várias pessoas. -->
+  <g stroke="#4ccb7f" stroke-width="16" stroke-linecap="round"><line x1="352" y1="250" x2="512" y2="250"/><line x1="512" y1="250" x2="672" y2="250"/></g>
+  <circle cx="352" cy="250" r="34" fill="#4ccb7f"/><circle cx="512" cy="250" r="46" fill="#4ccb7f"/><circle cx="672" cy="250" r="34" fill="#4ccb7f"/>
+  <text x="512" y="640" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="330" font-weight="800" letter-spacing="-6" fill="url(#letra)">CCC</text>
+</svg>
