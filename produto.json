@@ -19,7 +19,8 @@
   },
   "tutoriais": [
     "claude-login",
-    "contas-claude"
+    "contas-claude",
+    "este-computador"
   ],
   "semPaginas": [
     "computador",
@@ -27,7 +28,8 @@
     "conta-google",
     "acervo",
     "whatsapp",
-    "navegador"
+    "navegador",
+    "modo-gratis"
   ],
   "descricao": "Claude Code Compartilhado (CCC): o meu-bot na máquina compartilhada, com a conta padrão do administrador e as suas contas do Claude."
 }
