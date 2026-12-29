@@ -8,6 +8,7 @@
   "herdaDe": null,
   "maquinaFixa": "meu-box-compartilhado",
   "ponteLocal": true,
+  "custoNaConversa": true,
   "modulos": "meu-bot-compartilhado",
   "addon": "meu-bot-compartilhado",
   "releases": "diegofornalha/meu-bot-compartilhado-app",
