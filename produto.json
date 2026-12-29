@@ -9,6 +9,7 @@
   "maquinaFixa": "meu-box-compartilhado",
   "ponteLocal": true,
   "custoNaConversa": true,
+  "semSessaoNaLinha": true,
   "modulos": "meu-bot-compartilhado",
   "addon": "meu-bot-compartilhado",
   "releases": "diegofornalha/meu-bot-compartilhado-app",
